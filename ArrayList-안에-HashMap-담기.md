@@ -15,7 +15,7 @@ public ArrayList<HashMap<String, String>> getList() {
 		}
 	return list;
 }
-
+```
 
 cmanager.jsp
 ```jsp
